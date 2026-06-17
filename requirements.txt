@@ -1,6 +1,6 @@
 langdetect==1.0.9
 openai==1.68.2
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 pywebview==5.4
 translate==3.6.1
 httpx[socks]
